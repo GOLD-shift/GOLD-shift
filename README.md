@@ -9,7 +9,3 @@ I'm an independent developer from Romania. I build tools for my own projects and
 - [relieful-romaniei](https://github.com/GOLD-shift/relieful-romaniei): a geography study app about Romania's landforms, with maps, lessons and blind-map games. [Open the app](https://gold-shift.github.io/relieful-romaniei/).
 - A video clipping pipeline (private): it turns long streams into short clips with transcription, moment selection, cutting and rendering.
 - A model router (private): it sends tasks to different language models.
-
-## What I want a GPU for
-
-Running open-weight models for speech-to-text, translation and video analysis, plus small fine-tuning tests.
